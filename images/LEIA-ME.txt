@@ -1,0 +1,16 @@
+Coloque as seguintes imagens nesta pasta:
+
+- espaco.jpg    → imagem do espaço / galáxia (usada em index.html)
+- voyager.jpg   → sonda Voyager (usada em index.html)
+- terra.jpg     → planeta Terra (usada em planetas.html)
+- marte.jpg     → planeta Marte (usada em planetas.html)
+- jupiter.jpg   → planeta Júpiter (usada em planetas.html)
+- saturno.jpg   → planeta Saturno (usada em planetas.html)
+- lua.jpg       → Lua cheia (usada em planetas.html)
+- apollo11.jpg  → missão Apollo 11 (usada em missoes.html)
+- iss.jpg       → Estação Espacial Internacional (usada em missoes.html)
+- perseverance.jpg → Rover Perseverance (usada em missoes.html)
+
+Você pode baixar imagens gratuitas em:
+- https://unsplash.com (pesquise "space", "mars", "jupiter", etc.)
+- https://images.nasa.gov (imagens oficiais da NASA, domínio público)
